@@ -1,7 +1,8 @@
 from collections import Counter
+
 import numpy as np
 
-with open('1_input.txt') as f:
+with open("inputs/1_input.txt") as f:
     items = f.readlines()
 
 frequency = Counter(items).most_common()
